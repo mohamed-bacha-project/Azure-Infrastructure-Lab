@@ -1,0 +1,3 @@
+# Screenshots
+
+Azure portal screenshots.
